@@ -1,9 +1,6 @@
 <div align="center">
 
-# Robin (vexdev)
-
-**Dev • Researcher • Sailor • Manager**  
-*Work is god. Still shipping.*
+<img src="assets/glow-header.svg" alt="Robin (vexdev)" width="600"/>
 
 </div>
 
