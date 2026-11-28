@@ -5,7 +5,6 @@
 **Dev • Researcher • Sailor • Manager**  
 *Work is god. Still shipping.*
 
-[![X](https://img.shields.io/badge/X-@ROBIN404e-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ROBIN404e)
 [![GitHub](https://img.shields.io/badge/GitHub-robinnnn0101--ship--it-181717?style=for-the-badge&logo=github)](https://github.com/robinnnn0101-ship-it)
 
 </div>
