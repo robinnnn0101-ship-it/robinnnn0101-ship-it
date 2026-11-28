@@ -73,10 +73,14 @@ Comfortable across the stack: from low-level crypto and on-chain logic to React/
 
 ### Current Focus
 
-- Vexlore ecosystem (wallet, interchain calling, quantum layer)
-- Real-time Solana tools and signal systems
-- AI agents that own full workflows
-- Post-quantum cryptography research & implementation
+- Vexlore ecosystem (wallet, quantum layer, launchpad, storage)
+- VexDial — interchain wallet-to-wallet calling & messaging
+- Real-time Solana tools, snipers, and high-signal filters
+- AI agents that own full workflows end-to-end
+- Post-quantum cryptography research & ML-DSA implementations
+- Token launchpads and branded Pump.fun tooling
+- Wallet cleaners, reclaimers, and non-custodial multi-chain wallets
+- Decentralized storage networks with client-side encryption
 
 ---
 
