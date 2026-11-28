@@ -84,11 +84,13 @@ Comfortable across the stack: from low-level crypto and on-chain logic to React/
 
 ---
 
-### Stats
+### Highlights
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=robinnnn0101-ship-it&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=robinnnn0101-ship-it&layout=compact&theme=dark&hide_border=true&bg_color=0D1117)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=robinnnn0101-ship-it&theme=dark&hide_border=true&background=0D1117)
+![Shipping](https://img.shields.io/badge/Status-Still_Shipping-00C853?style=flat-square)
+![Solana](https://img.shields.io/badge/Focus-Solana_%2B_AI-9945FF?style=flat-square)
+![Quantum](https://img.shields.io/badge/Layer-Post--Quantum-6E40C9?style=flat-square)
+![Builder](https://img.shields.io/badge/Mode-Ship_Fast-FF6D00?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open_Source-Active-2EA44F?style=flat-square)
 
 ---
 
