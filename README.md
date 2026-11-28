@@ -15,17 +15,6 @@ Former Third Mate turned full-stack builder. I ship production systems on Solana
 
 Comfortable across the stack: from low-level crypto and on-chain logic to React/Next.js interfaces and the automation that keeps everything running.
 
-```js
-const robin = {
-  role: "Full-Stack Builder • Solana • AI Agents",
-  background: "Maritime (Third Mate) → Crypto / Blockchain Dev",
-  focus: ["Solana tooling", "AI agents", "Quantum-proof systems", "Interchain"],
-  currently: "Shipping Vexlore ecosystem + real-time Solana tools",
-  style: "Ship fast. Scale smart. Automate the boring parts.",
-  goal: "Build systems that keep working while I sleep"
-};
-```
-
 ---
 
 ### What I Build
