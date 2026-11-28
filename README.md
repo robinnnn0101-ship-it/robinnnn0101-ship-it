@@ -19,18 +19,48 @@ Comfortable across the stack: from low-level crypto and on-chain logic to React/
 
 ### What I Build
 
-| What I build | What it does |
-|---|---|
-| **AI Agents** | Multi-step agents that take a goal, call tools, and return finished work |
-| **Solana Tools** | Snipers, bundlers, real-time monitors, and high-signal filters |
-| **Interchain Systems** | Wallet-to-wallet calling and cross-chain primitives (VexDial) |
-| **Quantum-Proof** | Wallet & protocol designs built for post-quantum reality |
-| **Automation** | End-to-end scripts that remove manual steps from real workflows |
-| **Token Launchpads** | Branded Pump.fun-style launchpads with custom pairing and analytics |
-| **Wallet Tools** | Cleaners, reclaimers, and non-custodial multi-chain wallets with ML-DSA |
-| **Signal & Lore Bots** | Real-time X + on-chain analysis for high-conviction filters |
-| **Storage Networks** | Client-side encrypted, contribution-based decentralized storage |
-| **Research Tools** | Quantum battery simulators and post-quantum crypto prototypes |
+<table>
+<tr>
+<td><strong>🤖 AI Agents</strong></td>
+<td>Multi-step agents that take a goal, call tools, and return finished work</td>
+</tr>
+<tr>
+<td><strong>⚡ Solana Tools</strong></td>
+<td>Snipers, bundlers, real-time monitors, and high-signal filters</td>
+</tr>
+<tr>
+<td><strong>🌐 Interchain Systems</strong></td>
+<td>Wallet-to-wallet calling and cross-chain primitives (VexDial)</td>
+</tr>
+<tr>
+<td><strong>🛡 Quantum-Proof</strong></td>
+<td>Wallet & protocol designs built for post-quantum reality</td>
+</tr>
+<tr>
+<td><strong>⚙️ Automation</strong></td>
+<td>End-to-end scripts that remove manual steps from real workflows</td>
+</tr>
+<tr>
+<td><strong>🚀 Token Launchpads</strong></td>
+<td>Branded Pump.fun-style launchpads with custom pairing and analytics</td>
+</tr>
+<tr>
+<td><strong>👛 Wallet Tools</strong></td>
+<td>Cleaners, reclaimers, and non-custodial multi-chain wallets with ML-DSA</td>
+</tr>
+<tr>
+<td><strong>📡 Signal & Lore Bots</strong></td>
+<td>Real-time X + on-chain analysis for high-conviction filters</td>
+</tr>
+<tr>
+<td><strong>💾 Storage Networks</strong></td>
+<td>Client-side encrypted, contribution-based decentralized storage</td>
+</tr>
+<tr>
+<td><strong>🔬 Research Tools</strong></td>
+<td>Quantum battery simulators and post-quantum crypto prototypes</td>
+</tr>
+</table>
 
 ---
 
@@ -86,11 +116,11 @@ Comfortable across the stack: from low-level crypto and on-chain logic to React/
 
 ### Highlights
 
-![Shipping](https://img.shields.io/badge/Status-Still_Shipping-00C853?style=flat-square)
-![Solana](https://img.shields.io/badge/Focus-Solana_%2B_AI-9945FF?style=flat-square)
-![Quantum](https://img.shields.io/badge/Layer-Post--Quantum-6E40C9?style=flat-square)
-![Builder](https://img.shields.io/badge/Mode-Ship_Fast-FF6D00?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open_Source-Active-2EA44F?style=flat-square)
+![Shipping](https://img.shields.io/badge/Status-Still_Shipping-00C853?style=for-the-badge)
+![Solana](https://img.shields.io/badge/Focus-Solana_%2B_AI-9945FF?style=for-the-badge)
+![Quantum](https://img.shields.io/badge/Layer-Post--Quantum-6E40C9?style=for-the-badge)
+![Builder](https://img.shields.io/badge/Mode-Ship_Fast-FF6D00?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-Active-2EA44F?style=for-the-badge)
 
 ---
 
