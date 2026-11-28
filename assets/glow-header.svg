@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 42px; fill: #ffffff; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 18px; fill: #e0e0e0; }
+      .tagline { font-family: 'Segoe UI', Arial, sans-serif; font-style: italic; font-size: 16px; fill: #b0b0b0; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.75; }
+      }
+      .glow-text { animation: pulse 2.5s ease-in-out infinite; filter: url(#glow); }
+    </style>
+  </defs>
+  <rect width="600" height="180" fill="#0d1117"/>
+  <text x="300" y="70" text-anchor="middle" class="title glow-text">Robin (vexdev)</text>
+  <text x="300" y="110" text-anchor="middle" class="subtitle">Dev • Researcher • Sailor • Manager</text>
+  <text x="300" y="140" text-anchor="middle" class="tagline">Work is god. Still shipping.</text>
+</svg>
