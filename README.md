@@ -1,16 +1,8 @@
 <div align="center">
 
-<img src="assets/glow-header.svg" alt="Robin (vexdev)" width="600"/>
+<img src="assets/header.svg" alt="Robin (vexdev)" width="640"/>
 
 </div>
-
----
-
-### About
-
-Former Third Mate turned full-stack builder. I ship production systems on Solana — snipers, interchain tooling, quantum-proof wallets, and agents that actually finish the job instead of just suggesting it.
-
-Comfortable across the stack: from low-level crypto and on-chain logic to React/Next.js interfaces and the automation that keeps everything running.
 
 ---
 
