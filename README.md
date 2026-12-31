@@ -2,7 +2,7 @@
 
 Building production-grade infrastructure at the intersection of Solana, interchain communication, and post-quantum cryptography.
 
-## Vexlore Ecosystem
+## Vex Ecosystem
 
 | Product | Description | Status |
 |---------|-------------|--------|
